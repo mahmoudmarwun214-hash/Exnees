@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arab Traders Network</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', sans-serif;}
+    body {
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background: linear-gradient(160deg, #000000, #d4af37 40%, #004466 75%, #0088cc);
+      overflow:hidden;
+      color:#fff;
+      padding: 15px;
+    }
+
+    /* البطاقة */
+    .card {
+      background: rgba(0,0,0,0.65);
+      border-radius: 20px;
+      padding: 25px;
+      text-align:center;
+      box-shadow:0 8px 25px rgba(0,0,0,0.7);
+      z-index:2;
+      backdrop-filter: blur(8px);
+      max-width: 400px;
+      width: 100%;
+    }
+    .card h1 {
+      font-size:22px;
+      margin-bottom:18px;
+      color:#ffd700;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+      line-height:1.4;
+    }
+    .btn {
+      display:block;
+      margin:12px auto;
+      padding:14px 20px;
+      border-radius:12px;
+      font-size:16px;
+      font-weight:bold;
+      text-decoration:none;
+      transition:0.3s;
+      width:100%;
+      max-width: 320px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.4);
+    }
+    .btn-register {
+      background:#ffd700;
+      color:#000;
+    }
+    .btn-register:hover {
+      background:#e6c200;
+      transform:scale(1.05);
+    }
+    .btn-telegram {
+      background:#0088cc;
+      color:#fff;
+    }
+    .btn-telegram:hover {
+      background:#006fa3;
+      transform:scale(1.05);
+    }
+
+    /* صور الخلفية */
+    .bg-icon {
+      position:absolute;
+      opacity:0.08;
+      animation: float 25s infinite alternate ease-in-out;
+      z-index:1;
+      pointer-events: none;
+    }
+    @keyframes float {
+      from {transform: translateY(-30px) rotate(0deg);}
+      to {transform: translateY(30px) rotate(360deg);}
+    }
+    .icon1 {top:8%; left:4%; width:90px;}
+    .icon2 {top:18%; right:6%; width:110px;}
+    .icon3 {bottom:15%; left:10%; width:95px;}
+    .icon4 {bottom:8%; right:12%; width:100px;}
+
+    /* Responsiveness */
+    @media (min-width: 768px) {
+      .card h1 {font-size:26px;}
+      .btn {font-size:18px; padding:16px 25px;}
+      .icon1 {width:120px;}
+      .icon2 {width:140px;}
+      .icon3 {width:130px;}
+      .icon4 {width:120px;}
+    }
+  </style>
+</head>
+<body>
+  <!-- صور خلفية -->
+  <img src="https://img.icons8.com/color/480/bitcoin--v1.png" class="bg-icon icon1" alt="Bitcoin">
+  <img src="https://img.icons8.com/color/480/money-bag-euro.png" class="bg-icon icon2" alt="Money">
+  <img src="https://img.icons8.com/color/480/laptop.png" class="bg-icon icon3" alt="Laptop">
+  <img src="https://img.icons8.com/color/480/combo-chart--v1.png" class="bg-icon icon4" alt="Chart">
+
+  <!-- البطاقة -->
+  <div class="card">
+    <h1>🚀 ابدأ رحلتك مع Exness</h1>
+    <a href="https://one.exnesstrack.org/a/c_vwf00414y6" class="btn btn-register" target="_blank">🔗 سجل الآن</a>
+    <a href="https://t.me/Exness_TradingClub" class="btn btn-telegram" target="_blank">📱 انضم للتليجرام</a>
+  </div>
+</body>
+</html>
